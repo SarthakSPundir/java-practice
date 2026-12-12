@@ -1,8 +1,7 @@
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
-public class genericsPlayground {
+public class GenericsPlayground {
     public static <T extends Comparable<T>> T maxOf(List<T> list) {
         T max = list.get(0);
         for(T item : list){
