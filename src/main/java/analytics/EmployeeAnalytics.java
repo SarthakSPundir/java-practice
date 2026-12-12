@@ -50,7 +50,7 @@ public class EmployeeAnalytics {
         System.out.println(deptEmployeeCountMap);
 
         Map<String, Double> deptAvgSalary = employees.stream()
-                .collect(Collectors.groupingBy(Employee::dept, Collectors.averagingInt(Employee::salary)));
+                .collect(Collectors.groupingBy(Employee::dept, TreeMap::new, Collectors.averagingInt(Employee::salary)));
         System.out.println("Average Salary per Department");
         System.out.println(deptAvgSalary);
 
@@ -105,28 +105,6 @@ public class EmployeeAnalytics {
 
         highestPaidByDept.forEach((dept, emp) ->
                 System.out.println(dept + " " + emp.name() + " (" +  emp.salary() + ")"));
-
-        List<String> words = new ArrayList<>(List.of("the", "up", "down", "right", "left"));
-
-        List<String> upper = words.stream()
-                .map(String::toUpperCase)
-                .collect(Collectors.toCollection(ArrayList::new));
-
-        long count = employees.stream()
-                .filter(e -> e.city().equals("Mumbai"))
-                .count();
-
-        List<Integer> nums = new ArrayList<>(List.of(1, 2, 3, 4, 5));
-        List<Integer> evens = nums.stream()
-                .filter(n -> n % 2 == 0)
-                .collect(Collectors.toCollection(ArrayList::new));
-
-        Optional<Employee> youngest = employees.stream().min(Comparator.comparingInt(Employee::age));
-        Employee youngestEmployee = youngest.orElseThrow(() -> new IllegalStateException("No employees"));
-
-        Map<String, List<String>> namesByCity = employees.stream()
-                .collect(Collectors.groupingBy(Employee::city,Collectors.mapping(Employee::name,Collectors.toList())));
-
 
     }
 
