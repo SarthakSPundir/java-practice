@@ -1,0 +1,13 @@
+id,name,dept,salary,age,city,joinYear
+1,Asha,Engineering,95000,29,Bengaluru,2019
+2,Ravi,Engineering,120000,35,Pune,2016
+3,Meera,HR,60000,41,Mumbai,2015
+4,Karan,Sales,72000,26,Delhi,2021
+5,Priya,Engineering,88000,24,Bengaluru,2022
+6,Arjun,Sales,81000,31,Mumbai,2018
+7,Neha,HR,55000,23,Pune,2023
+8,Vikram,Finance,99000,38,Delhi,2017
+9,Sara,Finance,105000,33,Bengaluru,2020
+10,Rohit,Engineering,76000,22,Hyderabad,2023
+11,Divya,Sales,69000,28,Pune,2020
+12,Imran,Finance,91000,45,Mumbai,2014
